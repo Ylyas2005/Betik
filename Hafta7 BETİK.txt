@@ -1,0 +1,29 @@
+class smarthm:
+    def __init__(self,a,b):
+        self.say1=a
+        self.say2=b
+        self.memory=[]
+    def yenisayi(self,a,b):
+        self.s1=a
+        self.s2=b
+    def carpma(self):
+        sonuc=self.say1* self.say2
+        self.memory.append(sonuc)
+        print(sonuc)
+    def toplama(self):
+        sonuc=self.say1+self.say2
+        self.memory.append(sonuc)
+        print(sonuc)
+
+
+class hesapmakinesi:
+    def __init__(self,a,b):
+        self.say1=a
+        self.say2=b
+    def carpma(self):
+        sonuc=self.say1* self.say2
+        print(sonuc)
+    def toplama(self):
+        sonuc=self.say1+self.say2
+        print(sonuc)
+
